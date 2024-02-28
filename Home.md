@@ -1,9 +1,9 @@
 Welcome to the Strait-Diplomacy wiki!
 
 
-## title
+# title1
 
 
-* title2
+ ## title2
 
-> title3
+  ### title3
