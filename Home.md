@@ -1,4 +1,4 @@
-Welcome to the Strait-Diplomacy wiki!
+ Welcome to the Strait-Diplomacy wiki!
 
 
 # title1
